@@ -1,0 +1,23 @@
+{
+  "rows": 500000,
+  "total_seconds": 209.24,
+  "avg_ms_per_record": 0.4094,
+  "p95_ms_per_record": 1.0016,
+  "records_per_sec": 2389.6,
+  "groq_fallback_rows": 0,
+  "label_distribution": {
+    "0": 149763,
+    "1": 111172,
+    "2": 45671,
+    "3": 44497,
+    "4": 57137,
+    "5": 91760
+  },
+  "source_distribution": {
+    "regex_strong": 332036,
+    "ml_override": 5290,
+    "ml_zero_regex": 46681,
+    "regex_single": 111886,
+    "ml_priority": 4107
+  }
+}
