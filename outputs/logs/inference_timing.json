@@ -1,23 +1,23 @@
 {
   "rows": 500000,
-  "total_seconds": 207.6,
-  "avg_ms_per_record": 0.406,
-  "p95_ms_per_record": 0.9878,
-  "records_per_sec": 2408.4,
+  "total_seconds": 236.0,
+  "avg_ms_per_record": 0.4626,
+  "p95_ms_per_record": 1.1196,
+  "records_per_sec": 2118.7,
   "groq_fallback_rows": 0,
   "label_distribution": {
-    "0": 149763,
-    "1": 111172,
-    "2": 45671,
-    "3": 44497,
-    "4": 57137,
-    "5": 91760
+    "0": 149768,
+    "1": 116118,
+    "2": 47442,
+    "3": 44544,
+    "4": 50783,
+    "5": 91345
   },
   "source_distribution": {
-    "regex_strong": 332036,
-    "ml_override": 5290,
-    "ml_zero_regex": 46681,
-    "regex_single": 111886,
-    "ml_priority": 4107
+    "regex_strong": 330303,
+    "ml_override": 5341,
+    "ml_zero_regex": 46901,
+    "regex_single": 113307,
+    "ml_priority": 4148
   }
 }
