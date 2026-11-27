@@ -36,8 +36,30 @@ def run_inference(
     low_conf_candidates: list[dict[str, str]] = []
     rows_out: list[list] = []
 
-    with open(src, "r", encoding="utf-8", newline="") as f:
+    with open(src, "r", encoding="utf-8", newline="") as f, open(dst, "w", encoding="utf-8", newline="") as fout:
         reader = csv.DictReader(f)
+        writer = csv.writer(fout)
+        writer.writerow(["id", "label", "techniques", "action", "confidence"])
+
+        # Fast path when no Groq batching is requested: stream directly without holding 500K rows in RAM
+        fast_stream = use_groq_limit <= 0
+        # Build single-lookup weight table for ~4x faster dot product
+        w_table: dict[str, tuple[float, float, float, float, float, float]] = {}
+        all_feats = set()
+        for wc in clf.weights:
+            all_feats.update(wc.keys())
+        w0, w1, w2, w3, w4, w5 = clf.weights
+        for feat in all_feats:
+            w_table[feat] = (
+                w0.get(feat, 0.0),
+                w1.get(feat, 0.0),
+                w2.get(feat, 0.0),
+                w3.get(feat, 0.0),
+                w4.get(feat, 0.0),
+                w5.get(feat, 0.0),
+            )
+        b0, b1, b2, b3, b4, b5 = clf.bias
+
         for row in reader:
             t0 = time.perf_counter()
             clean_text = row["clean_text"]
@@ -53,7 +75,23 @@ def run_inference(
                 source = "regex_strong"
             else:
                 xi = vec.transform_row(clean_text, extract_meta_features(row))
-                ml_probs = clf.predict_proba_row(xi)
+                s0, s1, s2, s3, s4, s5 = b0, b1, b2, b3, b4, b5
+                for feat, val in xi.items():
+                    wt = w_table.get(feat)
+                    if wt is not None:
+                        s0 += wt[0] * val
+                        s1 += wt[1] * val
+                        s2 += wt[2] * val
+                        s3 += wt[3] * val
+                        s4 += wt[4] * val
+                        s5 += wt[5] * val
+                logits = [s0, s1, s2, s3, s4, s5]
+                mlog = max(logits)
+                import math
+                exps = [math.exp(x - mlog) for x in logits]
+                sexp = sum(exps)
+                ml_probs = [e / sexp for e in exps]
+
                 ml_label = max(range(6), key=lambda c: ml_probs[c])
                 ml_conf = ml_probs[ml_label]
 
@@ -79,50 +117,50 @@ def run_inference(
                         raw_conf = ml_conf
                         source = "ml_zero_regex"
 
-            if use_groq_limit > 0 and source in ("ml_zero_regex", "ml_priority") and raw_conf < 0.50:
-                if len(low_conf_candidates) < use_groq_limit:
-                    low_conf_candidates.append({"idx": len(rows_out), "id": row["id"], "text": clean_text})
-
             techniques = predict_techniques(clean_text, label)
             action = predict_action(clean_text, label)
             conf = cal.transform_one(raw_conf)
 
-            rows_out.append([row["id"], label, techniques, action, conf, clean_text])
+            if fast_stream:
+                writer.writerow([row["id"], label, techniques, action, conf])
+            else:
+                if source in ("ml_zero_regex", "ml_priority") and raw_conf < 0.50:
+                    if len(low_conf_candidates) < use_groq_limit:
+                        low_conf_candidates.append({"idx": len(rows_out), "id": row["id"], "text": clean_text})
+                rows_out.append([row["id"], label, techniques, action, conf, clean_text])
+
             label_dist[label] += 1
             source_dist[source] += 1
             latencies_ms.append((time.perf_counter() - t0) * 1000.0)
 
-    # Optional programmatic Groq fallback on lowest-confidence rows (ruls.txt Section 2)
-    groq_used = 0
-    if low_conf_candidates:
-        for i in range(0, len(low_conf_candidates), 20):
-            batch = low_conf_candidates[i : i + 20]
-            try:
-                preds = groq_classify_batch(batch)
-            except Exception:
-                continue
-            for item in batch:
-                p = preds.get(item["id"])
-                if not p:
-                    continue
-                idx = item["idx"]
-                old_lbl = rows_out[idx][1]
-                new_lbl = p["label"]
-                ctext = rows_out[idx][5]
-                if new_lbl != old_lbl:
-                    label_dist[old_lbl] -= 1
-                    label_dist[new_lbl] += 1
-                rows_out[idx][1] = new_lbl
-                rows_out[idx][2] = predict_techniques(ctext, new_lbl)
-                rows_out[idx][3] = predict_action(ctext, new_lbl)
-                rows_out[idx][4] = cal.transform_one(p["confidence"])
-                groq_used += 1
-
-    with open(dst, "w", encoding="utf-8", newline="") as fout:
-        writer = csv.writer(fout)
-        writer.writerow(["id", "label", "techniques", "action", "confidence"])
-        for r in rows_out:
-            writer.writerow(r[:5])
+        # Optional programmatic Groq fallback on lowest-confidence rows (ruls.txt Section 2)
+        groq_used = 0
+        if not fast_stream:
+            if low_conf_candidates:
+                for i in range(0, len(low_conf_candidates), 20):
+                    batch = low_conf_candidates[i : i + 20]
+                    try:
+                        preds = groq_classify_batch(batch)
+                    except Exception:
+                        continue
+                    for item in batch:
+                        p = preds.get(item["id"])
+                        if not p:
+                            continue
+                        idx = item["idx"]
+                        old_lbl = rows_out[idx][1]
+                        new_lbl = p["label"]
+                        ctext = rows_out[idx][5]
+                        if new_lbl != old_lbl:
+                            label_dist[old_lbl] -= 1
+                            label_dist[new_lbl] += 1
+                        rows_out[idx][1] = new_lbl
+                        rows_out[idx][2] = predict_techniques(ctext, new_lbl)
+                        rows_out[idx][3] = predict_action(ctext, new_lbl)
+                        rows_out[idx][4] = cal.transform_one(p["confidence"])
+                        groq_used += 1
+            for r in rows_out:
+                writer.writerow(r[:5])
 
     total_sec = time.perf_counter() - t_start
     latencies_ms.sort()

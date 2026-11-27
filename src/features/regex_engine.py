@@ -15,9 +15,9 @@ PATTERNS_CLASS_1 = [
     re.compile(r"\b(?:pin|otp|password|passcode|cvv|nid|mpin|tpin)\b"),
     re.compile(rf"{BN_L}(?:পিন|ওটিপি|পাসওয়ার্ড|এনআইডি|গোপন\s*নম্বর){BN_R}"),
     re.compile(r"\b(?:bkash|bikash|nagad|rocket|upay|mcash|surecash|tap|bank|helpline|agent|support|refund)\b.{0,80}\b(?:pin|otp|password|cvv|card|nid|(?:6[\s\-]*digit|login|verification|secret)\s*code)\b"),
-    re.compile(r"(?:bhul|vul|ভুল|by\s*mistake|wrong\s*transfer|wrong\s*transaction|accidentally\s*sent|came\s*to\s*your.{0,30}by\s*mistake).{0,85}(?:number|transfer|taka|টাকা|হয়ে গেছে|re[tu]+rn|reutrn|ferot|refund|immediately|agent|send\s*(?:it|money)\s*back|code|otp|pin)"),
-    re.compile(r"(?:ferot|ফেরত|kindly\s*return|please\s*return|please\s*reutrn|send\s*it\s*back).{0,60}(?:pin|otp|পিন|taka|টাকা|den|din|দিন|immediately|trouble|bipode|it\b|\+880|01)"),
-    re.compile(r"(?:account|acc|sim|bkash|nagad|নগদ|বিকাশ|অ্যাকাউন্ট).{0,50}(?:block|band|bandh|off|suspend|বন্ধ|যাচাই|verify)"),
+    re.compile(r"(?:bhul|vul|ভুল|by\s*mistake|wrong\s*tr[a-z]{4,10}er|accidentally\s*sent|came\s*to\s*your.{0,30}by\s*mistake).{0,85}(?:number|transfer|taka|টাকা|হয়ে গেছে|re[tu]+rn|reutrn|ferot|refund|immediately|agent|send\s*(?:it|money)\s*back|code|otp|pin|trouble)"),
+    re.compile(r"(?:ferot|ফেরত|ki[dn]{2}ly\s*re[tu]{2}rn|please\s*re[tu]{2}rn|send\s*it\s*back).{0,60}(?:pin|otp|পিন|taka|টাকা|den|din|দিন|immediately|trouble|bipode|it\b|\+880|01)"),
+    re.compile(r"\b(?:account|acc|sim|wallet|অ্যাকাউন্ট)\b.{0,50}(?:\b(?:block|blocked|band|bandh|off|suspend|suspended|verify)\b|বন্ধ|যাচাই)"),
     re.compile(r"(?:share|send|reply|rpely|bolen|pathan|din|dao|read\s*o[ut]+|tell\s*me|দিন|পাঠান|বলুন).{0,45}\b(?:pin|otp|nid|cvv|পিন|(?:the\s*|verification\s*|login\s*|6[\s\-]*digit\s*)?code)\b"),
     re.compile(r"\b(?:pin|otp|cvv|পিন|(?:verification|login|6[\s\-]*digit)\s*code)\b.{0,45}(?:share|send|reply|rpely|bolen|pathan|den|din|dao|দিন|পাঠান|বলুন)"),
     re.compile(r"(?:unusual\s*login|kyc\s*update|expire\s*today|card\s*flag|limit\s*barano|pending\s*refund).{0,80}(?:code|otp|pin|nid|cvv|read)"),
@@ -26,13 +26,13 @@ PATTERNS_CLASS_1 = [
 PATTERNS_CLASS_2 = [
     re.compile(r"\b(?:jitechen|jitechne|jitar|won|winner|prize|lottery|jackpot|giveaway|mystery\s*box)\b|prizejitechen|woncashback"),
     re.compile(rf"{BN_L}(?:জিতেছ[েো]ন?|পুরস্কার|লটারি|লাকি\s*ড্র)"),
-    re.compile(r"\b(?:lucky\s*draw|loyalty\s*reward|spin\s*and\s*win|free\s*(?:smartphone|wi[\-\s]*fi\s*router|iphone)|toyota\s*car)\b"),
+    re.compile(r"\b(?:lucky\s*draw|loyalty\s*reward|spin\s*and\s*win|free\s*(?:smartphone|wi[\-\s]*fi\s*router|iphone|samsung)|toyota\s*car)\b"),
     re.compile(r"\b(?:cashback|ক্যাশব্যাক|reward|rewards\s*app|gift|উপহার|voucher|bonus|বোনাস|stipend)\b.{0,80}\b(?:claim|click|tap|win|selected|select\s*hoy|পেতে|ক্লিক|প্রসেসিং\s*ফি|delive[ry]+\s*ch?a[rg]+e|processing\s*fee|download|install|get\s*tk|fee\s*din|pay)\b"),
     re.compile(r"(?:ঈদ\s*বোনাস|বোনাস!).{0,80}(?:পেতে|প্রসেসিং\s*ফি|ক্লিক|লিঙ্ক|লিংকে)"),
     re.compile(r"(?:congratulations?|অভিনন্দন).{0,60}(?:tk|bdt|taka|টাকা|won|jitechen|জিতেছ|lucky|winner|cashback|জিতার)"),
     re.compile(r"\b(?:\d+\s*(?:lakh|lac|crore)|10,?000|50,?000)\b.{0,30}(?:taka|টাকা|tk).{0,40}(?:jite|won|claim|ক্যাশব্যাক)"),
     re.compile(r"\b(?:free\s*\d+\s*gb\s*data\s*gift|claim\s*(?:your\s*)?free\s*[\d,]+\s*usdt\s*airdrop|answer\s*\d+\s*questions\s*and\s*win|take\s*the\s*\d+[\s\-]*min\s*survey)\b"),
-    re.compile(r"select\s*hoy[ea-z]*\s*(?:tk|taka)?\s*\d*.*fee\s*din"),
+    re.compile(r"(?:motorbike|car|iphone|smartphone|laptop|prize).{0,40}select\s*hoy[ea-z]*"),
 ]
 
 PATTERNS_CLASS_3 = [
@@ -41,7 +41,7 @@ PATTERNS_CLASS_3 = [
     re.compile(r"(?:প্রতিদিন|দৈনিক).{0,30}(?:টাকা|আয়|উপার্জন)"),
     re.compile(r"\b(?:tasks?|টাস্ক|youtube|facc?ebook\s*page|like)\b.{0,70}\b(?:earn|income|commission|taka|টাকা|tk|refund|unlock|join|গ্রুপ|group)\b"),
     re.compile(r"(?:repay|refund)\s*(?:with|\+)\s*\d+%\s*commission|buy\s*gift\s*cards?"),
-    re.compile(r"(?:lok\s*niche|লোক\s*নিচ্ছে|is\s*hiring|brand\s*ambassador|selected\s*(?:at|as)).{0,80}(?:beton|salary|বেতন|deposit|task|ghor\s*theke|রেজিস্ট্রেশন\s*ফি|earn|pay\s*tk|kit)"),
+    re.compile(r"(?:lok\s*niche|লোক\s*নিচ্ছে|is\s*hiring|brand\s*ambassador|selected\s*(?:at|as)|[a-z\-]+\s+e\s+select\s*hoyechen).{0,80}(?:beton|salary|বেতন|deposit|task|ghor\s*theke|রেজিস্ট্রেশন\s*ফি|earn|pay\s*tk|tk\s*\d+\s*fee|kit)"),
     re.compile(r"\b(?:invest|investment|বিনিয়োগ|crypto|bitcoin|btc|trading\s*signals?|double\s*your\s*money|দ্বিগুণ)\b"),
     re.compile(r"(?:join|যোগ\s*দিন).{0,40}(?:whatsapp|telegram|vip|group|হোয়াটসঅ্যাপ)|(?:whatsapp|telegram).{0,25}(?:join|যোগ)"),
     re.compile(r"\b(?:deposit|registration\s*fee|visa\s*fee|security\s*first|enroll\s*now)\b.{0,50}(?:tk|taka|job|position|confirm|course|guaranteed|task\s*unlock)"),
@@ -169,19 +169,16 @@ def score_task_a(clean_text: str, noise_ratio: float = 0.0) -> tuple[int, dict[i
     if max_scam == 0:
         return 0, scores, 0.50 if legit_hits == 0 else 0.85
 
-    # Priority tie-breaking: 1 > 2 > 4 > 3 > 5 > 0
-    best_label = 0
-    best_score = 0
+    # Priority order: stop at the first matching category (1 > 2 > 4 > 3 > 5 > 0)
     for label in PRIORITY_ORDER:
         if label == 0:
             continue
         sc = scores[label]
-        if sc > best_score:
-            best_label = label
-            best_score = sc
+        if sc > 0:
+            conf = min(0.95, 0.55 + 0.12 * sc)
+            return label, scores, round(conf, 4)
 
-    conf = min(0.95, 0.55 + 0.12 * best_score)
-    return best_label, scores, round(conf, 4)
+    return 0, scores, 0.50
 
 
 def predict_techniques(clean_text: str, pred_label: int) -> str:
