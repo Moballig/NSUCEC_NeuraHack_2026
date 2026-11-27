@@ -90,13 +90,13 @@ def build_notebook() -> Path:
 
 2. **External Datasets, Pretrained Models, and APIs**:
    - **External Datasets**: None. Only `sample.csv` (86 labeled rows) and synthetic training data generated without using `test.csv`.
-   - **Pretrained Models / APIs**: Groq Cloud API (`https://api.groq.com/openai/v1/chat/completions`), model `openai/gpt-oss-120b` (used solely for synthetic training data generation with zero `test.csv` text in prompts). Provider: Groq, Inc. API key loaded from `.env` (`GROQ_API_KEY`).
+   - **Pretrained Models / APIs**: Groq Cloud API (`https://api.groq.com/openai/v1/chat/completions`), model `qwen/qwen3.8-27b` (primary: synthetic training data generation with zero `test.csv` text in prompts; optional low-confidence test inference, `ruls.txt` §2). Fallbacks used only if the primary API errors: OpenRouter (`https://openrouter.ai/api/v1/chat/completions`, model `google/gemma-4-26b-a4b-it`) and Google Gemini (`https://generativelanguage.googleapis.com/v1beta/openai/chat/completions`, model `gemini-flash-latest`). All keys loaded from `.env` (`GROQ_API_KEY`, `OPENROUTER_API_KEY`, `GEMINI_API_KEY`); no key is embedded in this notebook.
 
 3. **Method & Validation Strategy**:
    - **Preprocessing**: Unicode NFKC normalization, zero-width character stripping, Cyrillic/Greek homoglyph mapping, repeated-letter collapsing (preserving digits), `|||` multi-turn conversation parsing.
    - **Task A (Label 0-5)**: Regex pattern engine with anti-pattern legitimate overrides and priority tie-breaking (`1 > 2 > 4 > 3 > 5 > 0`), ensembled with a balanced L2-regularized Sparse Multinomial Logistic Regression trained on `char_wb (2-5)` + `word (1-2)` TF-IDF and meta features over `sample.csv` + Groq synthetic data.
    - **Tasks B & C**: Rule-based technique (`T1-T6` / `NONE`) and intended-action (`0-5`) extractors conditioned on predicted label, strictly enforcing `NONE` and `0` for classes `0` and `5`.
-   - **Task D (Confidence)**: Pool Adjacent Violators (PAVA) isotonic calibration fit on 5-fold stratified CV out-of-fold predictions, clipped to `[0.05, 0.98]`.
+   - **Task D (Confidence)**: Pool Adjacent Violators (PAVA) isotonic calibration with order-preserving pseudo-count smoothing, fit on 481 cross-fitted (raw confidence, correct) signals pooled from `sample.csv` out-of-fold rows and a 5-fold holdout over `sample.csv` + synthetic data (41 observed errors), clipped to `[0.05, 0.98]`. Fit performs no I/O; persistence is an explicit caller step.
    - **Validation & Compliance**: 5-fold Stratified CV on `sample.csv` (`seed=42`). No pseudo-labeling, no clustering, and no training/adaptation on `test.csv`.
 
 4. **Random Seeds**:
@@ -207,13 +207,15 @@ def build_readme() -> Path:
 
 ## Approximate Runtime (CPU)
 - Preprocessing 500,000 test records: ~55 seconds
-- Synthetic generation via Groq API (`openai/gpt-oss-120b`): ~3 minutes (free-tier TPM rate limit backoff)
+- Synthetic generation via Groq API (`qwen/qwen3.8-27b`): ~3 minutes (free-tier TPM rate limit backoff)
 - TF-IDF + LR training & 5-fold CV: < 2 seconds
 - Full 500,000-row batch inference: ~198 seconds (~0.39 ms avg / ~0.94 ms P95 per record)
 
 ## API Usage Notes
-- Provider: Groq (`https://api.groq.com/openai/v1/chat/completions`), model `openai/gpt-oss-120b`.
+- Primary: Groq (`https://api.groq.com/openai/v1/chat/completions`), model `qwen/qwen3.8-27b`.
+- Fallbacks (only on primary failure): OpenRouter `google/gemma-4-26b-a4b-it`, Google Gemini `gemini-flash-latest` (OpenAI-compatible endpoint).
 - Used strictly for generating synthetic training examples (zero `test.csv` text or predictions used).
+- Keys are read from `.env` (`GROQ_API_KEY`, `OPENROUTER_API_KEY`, `GEMINI_API_KEY`).
 - Random seed: `42`.
 """
     FINAL_PKG_DIR.mkdir(parents=True, exist_ok=True)

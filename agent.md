@@ -37,7 +37,7 @@ A (preprocess) → B (features) → C (model) → D (tasks B/C) + E (calibration
 4. All agents read `CLAUDE.md` before starting
 
 ## Groq API Usage
-- Model: `openai/gpt-oss-120b` (primary) / `openai/gpt-oss-20b` (fast)
+- Model: `qwen/qwen3.8-27b` (primary + batch fallback)
 - Use for: synthetic data generation, direct test inference on ambiguous records
 - Rate limit: respect Groq free tier limits (30 req/min, 14.4K tokens/min)
 - All calls via `src/utils/groq_client.py`

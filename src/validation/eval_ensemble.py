@@ -37,10 +37,9 @@ def main() -> dict:
         raw_confs.append(res["raw_confidence"])
         sources[res["source"]] = sources.get(res["source"], 0) + 1
 
-    cal_stats = evaluate_calibration(y_true, y_pred, raw_confs)
-    from src.calibration.calibrate import IsotonicCalibrator
-
-    cal_confs = IsotonicCalibrator.load().transform(raw_confs)
+    cal_stats, cal = evaluate_calibration(y_true, y_pred, raw_confs)
+    cal.save()  # explicit persistence: evaluation itself never writes configs/
+    cal_confs = cal.transform(raw_confs)
     summary = evaluate_all(y_true, y_pred, t_true, t_pred, a_true, a_pred, cal_confs)
     summary["per_class_f1"] = {str(k): round(v, 4) for k, v in per_class_f1(y_true, y_pred).items()}
     summary["sources"] = sources

@@ -60,7 +60,7 @@ def combine_regex_and_ml(
     return ml_label, round(ml_conf, 4), "ml_zero_regex"
 
 
-def groq_classify_batch(records: list[dict[str, str]], model: str = "openai/gpt-oss-20b") -> dict[str, dict]:
+def groq_classify_batch(records: list[dict[str, str]], model: str = "qwen/qwen3.8-27b") -> dict[str, dict]:
     """Direct programmatic LLM inference on low-confidence test records (ruls.txt Section 2)."""
     if not records:
         return {}

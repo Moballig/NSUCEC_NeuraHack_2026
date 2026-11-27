@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "openrouter": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "OpenRouter (fallback)",
+      "options": {
+        "baseURL": "https://openrouter.ai/api/v1",
+        "apiKey": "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"
+      },
+      "models": {
+        "google/gemma-4-26b-a4b-it": {
+          "name": "Gemma 4 26B A4B (free)"
+        }
+      }
+    },
+    "gemini": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Google Gemini (fallback)",
+      "options": {
+        "baseURL": "https://generativelanguage.googleapis.com/v1beta/openai",
+        "apiKey": "AQ.Ab8RN6JIWTPz8m3jE49G3TwIgklbqxQdeJJju_jZG8KuuoNE_Q"
+      },
+      "models": {
+        "gemini-flash-latest": {
+          "name": "Gemini Flash (latest)"
+        }
+      }
+    }
+  }
+}

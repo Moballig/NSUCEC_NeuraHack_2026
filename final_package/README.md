@@ -9,11 +9,13 @@
 
 ## Approximate Runtime (CPU)
 - Preprocessing 500,000 test records: ~55 seconds
-- Synthetic generation via Groq API (`openai/gpt-oss-120b`): ~3 minutes (free-tier TPM rate limit backoff)
+- Synthetic generation via Groq API (`qwen/qwen3.8-27b`): ~3 minutes (free-tier TPM rate limit backoff)
 - TF-IDF + LR training & 5-fold CV: < 2 seconds
 - Full 500,000-row batch inference: ~198 seconds (~0.39 ms avg / ~0.94 ms P95 per record)
 
 ## API Usage Notes
-- Provider: Groq (`https://api.groq.com/openai/v1/chat/completions`), model `openai/gpt-oss-120b`.
+- Primary: Groq (`https://api.groq.com/openai/v1/chat/completions`), model `qwen/qwen3.8-27b`.
+- Fallbacks (only on primary failure): OpenRouter `google/gemma-4-26b-a4b-it`, Google Gemini `gemini-flash-latest` (OpenAI-compatible endpoint).
 - Used strictly for generating synthetic training examples (zero `test.csv` text or predictions used).
+- Keys are read from `.env` (`GROQ_API_KEY`, `OPENROUTER_API_KEY`, `GEMINI_API_KEY`).
 - Random seed: `42`.
