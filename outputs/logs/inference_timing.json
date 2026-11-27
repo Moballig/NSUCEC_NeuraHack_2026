@@ -1,9 +1,9 @@
 {
   "rows": 500000,
-  "total_seconds": 283.63,
-  "avg_ms_per_record": 0.5535,
-  "p95_ms_per_record": 1.535,
-  "records_per_sec": 1762.9,
+  "total_seconds": 207.6,
+  "avg_ms_per_record": 0.406,
+  "p95_ms_per_record": 0.9878,
+  "records_per_sec": 2408.4,
   "groq_fallback_rows": 0,
   "label_distribution": {
     "0": 149763,
