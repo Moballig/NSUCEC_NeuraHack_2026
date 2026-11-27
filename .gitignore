@@ -1,0 +1,16 @@
+# Secrets & environment
+.env
+final_package/.env
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Large raw / processed / submission artifacts (>10MB or generated outputs)
+nsucec-neurahack-2026-preliminary/test.csv
+nsucec-neurahack-2026-preliminary/sample_submission.csv
+data/raw/
+data/processed/test_clean.csv
+outputs/submissions/submission.csv
+final_package/submission.csv
+final_package/*.zip
