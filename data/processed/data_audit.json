@@ -1,0 +1,141 @@
+{
+  "sample": {
+    "row_count": 86,
+    "columns": [
+      "id",
+      "text",
+      "label",
+      "techniques",
+      "action"
+    ],
+    "null_counts": {},
+    "label_distribution": {
+      "0 (Legitimate)": 32,
+      "1 (MFS/OTP scam)": 12,
+      "2 (Prize/lottery scam)": 10,
+      "3 (Fake job/investment)": 11,
+      "4 (Delivery/parcel phishing)": 9,
+      "5 (Promotional spam)": 12
+    },
+    "technique_counts": {
+      "T1": 21,
+      "T2": 11,
+      "T3": 13,
+      "T4": 12,
+      "T5": 18,
+      "T6": 11,
+      "NONE": 44
+    },
+    "action_counts": {
+      "0": 44,
+      "1": 12,
+      "2": 12,
+      "3": 8,
+      "4": 7,
+      "5": 3
+    },
+    "label_x_action": {
+      "0": {
+        "0": 32
+      },
+      "1": {
+        "1": 11,
+        "2": 1
+      },
+      "2": {
+        "3": 5,
+        "2": 2,
+        "4": 1,
+        "5": 1,
+        "1": 1
+      },
+      "3": {
+        "4": 6,
+        "2": 4,
+        "5": 1
+      },
+      "4": {
+        "2": 5,
+        "3": 3,
+        "5": 1
+      },
+      "5": {
+        "0": 12
+      }
+    },
+    "label_x_techniques": {
+      "0": {
+        "NONE": 32
+      },
+      "1": {
+        "T1|T2|T5": 6,
+        "T1|T2": 1,
+        "T4|T2": 1,
+        "T2|T5": 1,
+        "T1|T4|T2": 1,
+        "T3|T5": 1,
+        "T5|T2": 1
+      },
+      "2": {
+        "T4|T5": 3,
+        "T1|T4|T5": 1,
+        "T4|T3": 1,
+        "T1|T3|T4": 1,
+        "T1|T4": 3,
+        "T4": 1
+      },
+      "3": {
+        "T6": 5,
+        "T3|T6": 2,
+        "T1|T3|T6": 2,
+        "T6|T3": 1,
+        "T6|T5": 1
+      },
+      "4": {
+        "T1|T3": 2,
+        "T3": 2,
+        "T1|T5": 2,
+        "T1": 1,
+        "T1|T3|T5": 1,
+        "T5": 1
+      },
+      "5": {
+        "NONE": 12
+      }
+    },
+    "class_0_5_rule_violations": [],
+    "conversations": {
+      "multi_message_rows": 8,
+      "single_message_rows": 78,
+      "max_messages": 5,
+      "avg_messages": 1.22
+    },
+    "language_distribution": {
+      "english": 57,
+      "banglish": 23,
+      "bangla": 6
+    },
+    "artifacts": {
+      "zero_width_rows": 2,
+      "cyrillic_lookalike_rows": 3,
+      "url_rows": 12,
+      "digit_rows": 74
+    }
+  },
+  "test": {
+    "row_count": 500000,
+    "columns": [
+      "id",
+      "text"
+    ],
+    "empty_text_rows": 0,
+    "multi_message_rows": 107248,
+    "max_messages": 12,
+    "language_distribution": {
+      "bangla": 2950,
+      "banglish": 174070,
+      "english": 271093,
+      "mixed": 51887
+    }
+  }
+}

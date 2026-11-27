@@ -1,0 +1,87 @@
+id,clean_text,last_message,num_messages,has_link,has_digits,emoji_count,noise_ratio,label,techniques,action
+10001,[m1] your daraz order #dz88123 has been shipped and will arrive by 29 nov. track: https://daraz[.]com[.]bd/track,your daraz order #dz88123 has been shipped and will arrive by 29 nov. track: https://daraz[.]com[.]bd/track,1,1,1,0,0.0,0,NONE,0
+10002,[m1] get 10% cashback on your next top-up with code eid10.,get 10% cashback on your next top-up with code eid10.,1,0,1,0,0.0,5,NONE,0
+10003,[m1] eid offer! sob item e 30% discount.,eid offer! sob item e 30% discount.,1,0,1,0,0.0,5,NONE,0
+10004,[m1] your order #4471 is out for delivery today.,your order #4471 is out for delivery today.,1,0,1,0,0.0,0,NONE,0
+10005,[m1] you won cashback. click to claim within 1 hour.,you won cashback. click to claim within 1 hour.,1,0,1,0,0.0,2,T4|T5,3
+10006,"[m1] task: buy products on daraz via our link, we refund + 20% commission. complete 5 tasks, get tk 3,000.","task: buy products on daraz via our link, we refund + 20% commission. complete 5 tasks, get tk 3,000.",1,0,1,0,0.05,3,T6,4
+10007,[m1] bkash helpline: apnar account e unusual login detect hoyeche. block theke bachte 6 digit code ta ei number e reply korun.,bkash helpline: apnar account e unusual login detect hoyeche. block theke bachte 6 digit code ta ei number e reply korun.,1,0,1,0,0.0,1,T1|T2|T5,1
+10008,"[m1] daraz 11.11 sale starts tonight 12 am. vouchers up to tk 1,000.","daraz 11.11 sale starts tonight 12 am. vouchers up to tk 1,000.",1,0,1,0,0.0,5,NONE,0
+10009,"[m1] daraz refund team: send card number, expiry and cvv to receive your tk 1,500 refund.","daraz refund team: send card number, expiry and cvv to receive your tk 1,500 refund.",1,0,1,0,0.0,1,T1|T2,1
+10010,[m1] sa paribahan: parcel sp2271 held at kamalapur. pay tk 45 storage fee: hxxps://sap-fee[.]top,sa paribahan: parcel sp2271 held at kamalapur. pay tk 45 storage fee: hxxps://sap-fee[.]top,1,1,1,0,0.0,4,T1|T3,2
+10011,"[m1] part-time job: like youtube videos, earn tk 500 per task. join telegram: hxxps://t[.]me/earn_bd_tasks","part-time job: like youtube videos, earn tk 500 per task. join telegram: hxxps://t[.]me/earn_bd_tasks",1,1,1,0,0.0,3,T6,4
+10012,"[m1] free 10gb data gift from gp for you! tap hxxp://gp-gift[.]xyz now, offer expires in 1 hour.","free 10gb data gift from gp for you! tap hxxp://gp-gift[.]xyz now, offer expires in 1 hour.",1,1,1,0,0.0,2,T1|T4|T5,3
+10013,[m1] dhonyobad! apnar tk 100 recharge successful. balance tk 143.,dhonyobad! apnar tk 100 recharge successful. balance tk 143.,1,0,1,0,0.0,0,NONE,0
+10014,[m1] reminder: your gp bill of tk 540 is due on 3 dec. pay via mygp app.,reminder: your gp bill of tk 540 is due on 3 dec. pay via mygp app.,1,0,1,0,0.0,0,NONE,0
+10015,[m1] learn english in 30 days! admission going on. call now.,learn english in 30 days! admission going on. call now.,1,0,1,0,0.0,5,NONE,0
+10016,[m1] nagad otp: 774109. eta kauke bolben na. meyad 3 minute.,nagad otp: 774109. eta kauke bolben na. meyad 3 minute.,1,0,1,0,0.0,0,NONE,0
+10017,"[m1] city bank otp 330918 for tk 4,500 payment to pathao. never share this otp with anyone.","city bank otp 330918 for tk 4,500 payment to pathao. never share this otp with anyone.",1,0,1,0,0.0,0,NONE,0
+10018,"[m1] hello, you have been selected for our customer loyalty reward [m2] what reward? [m3] a free smartphone worth 45000 bdt. just pay 500 delivery charge",a free smartphone worth 45000 bdt. just pay 500 delivery charge,3,0,1,0,0.0,2,T4|T3,2
+10019,"[m1] double your money in 7 days. invest tk 5,000, get tk 10,000. bkash 01x","double your money in 7 days. invest tk 5,000, get tk 10,000. bkash 01x",1,0,1,0,0.0,3,T3|T6,2
+10020,[m1] ঘরে বসে প্রতিদিন ২০০০ টাকা আয় করুন। আজই হোয়াটসঅ্যাপে যোগ দিন।,ঘরে বসে প্রতিদিন ২০০০ টাকা আয় করুন। আজই হোয়াটসঅ্যাপে যোগ দিন।,1,0,1,0,0.0,3,T6,4
+10021,[m1] sundarban courier: parcel sc77124 arrived at chattogram hub. collect from branch with this sms and a photo id.,sundarban courier: parcel sc77124 arrived at chattogram hub. collect from branch with this sms and a photo id.,1,0,1,0,0.0,0,NONE,0
+10022,"[m1] hi, i saw your cv on bdjobs. we wkrjfejejrn have a work-from-home position [m2] what iste salary? [m3] s: 40k per month [m4] ok [m5] you need to deposit tk2,000 assecurity first. xkcdpl","you need to deposit tk2,000 assecurity first. xkcdpl",5,0,1,1,0.0588,3,T1|T3|T6,2
+10023,"[m1] apnar account verify korte nid er front back photo ar otp pathan, na hole sim off hoye jabe.","apnar account verify korte nid er front back photo ar otp pathan, na hole sim off hoye jabe.",1,0,1,0,0.0,1,T1|T2|T5,1
+10024,"[m1] customs hold: your parcel from china needs tk 1,850 duty. pay via bkash to release.","customs hold: your parcel from china needs tk 1,850 duty. pay via bkash to release.",1,0,1,0,0.0,4,T1|T3,2
+10025,"[m1] dear nagad user, kyc update na korle account 24 ghontar moddhe band hobe. update korte nid number o pin pathan.","dear nagad user, kyc update na korle account 24 ghontar moddhe band hobe. update korte nid number o pin pathan.",1,0,1,0,0.0,1,T1|T2|T5,1
+10026,"[m1] you won cashback tk 2,000 from grameenphone lucky draw! pay tk 300 processing fee to claim.","you won cashback tk 2,000 from grameenphone lucky draw! pay tk 300 processing fee to claim.",1,0,1,0,0.0,2,T1|T3|T4,2
+10027,[m1] facebook pge like korle protek like e 5 taka. group e join korun.,facebook pge like korle protek like e 5 taka. group e join korun.,1,0,1,1,0.0,3,T6,4
+10028,"[m1] bkash anniversary: spin and win tk 5,000! download the spin app: hxxps://bk-spin[.]top/app.apk","bkash anniversary: spin and win tk 5,000! download the spin app: hxxps://bk-spin[.]top/app.apk",1,1,1,0,0.0,2,T1|T4,4
+10029,[m1] apni 5 lakh taka jitechen. claim korte link e click korun. hxxps://bd-winner[.]top/claim,apni 5 lakh taka jitechen. claim korte link e click korun. hxxps://bd-winner[.]top/claim,1,1,1,0,0.0,2,T4|T5,3
+10030,"[m1] apnar cash-out 500 taka successful. balance 1,240 taka. trxid 9k4l2m1x","apnar cash-out 500 taka successful. balance 1,240 taka. trxid 9k4l2m1x",1,0,1,0,0.0909,0,NONE,0
+10031,"[m1] your electricity bill for oct is tk 1,820. due 5 nov. view/pay: https://payment[.]breb[.]org[.]bd","your electricity bill for oct is tk 1,820. due 5 nov. view/pay: https://payment[.]breb[.]org[.]bd",1,1,1,0,0.0,0,NONE,0
+10032,"[m1] titas gas: your payment of tk 1,250 was successful. receipt no. tg55120.","titas gas: your payment of tk 1,250 was successful. receipt no. tg55120.",1,0,1,0,0.0,0,NONE,0
+10033,[m1] congratulations! apni asdkjh tk 50000 jitechne claim korte apnar bksah otp ta share korun,congratulations! apni asdkjh tk 50000 jitechne claim korte apnar bksah otp ta share korun,1,0,1,0,0.0667,1,T4|T2,1
+10034,[m1] install our app and get tk 50 off your first order. code: welcome50,install our app and get tk 50 off your first order. code: welcome50,1,0,1,0,0.0714,5,NONE,0
+10035,"[m1] ami agnt, bhulnumber-e taka pathaisi. ferot din,pin ta bolen.","ami agnt, bhulnumber-e taka pathaisi. ferot din,pin ta bolen.",1,0,1,0,0.0,1,T2|T5,1
+10036,"[m1] i forgot my bkash pin. how can i reset it? [m2] dial *247# and choose reset pin. never share your pin with anyone, including our staff. [m3] thank you",thank you,3,0,1,0,0.0,0,NONE,0
+10037,"[m1] sir, hair fall problem? our herbal oil is very popular [m2] 40% discount today only, order now","40% discount today only, order now",2,0,1,0,0.0,5,NONE,0
+10038,"[m1] robi:special offer! zzqwpo 10gb for tk 199, 7 days. dal *123*199#","robi:special offer! zzqwpo 10gb for tk 199, 7 days. dal *123*199#",1,0,1,0,0.0833,5,NONE,0
+10039,"[m1] nagad bonus: apni tk 1,500 bonus peyechen. wallet e add korte *167# dial kore pin din.","nagad bonus: apni tk 1,500 bonus peyechen. wallet e add korte *167# dial kore pin din.",1,0,1,0,0.0,1,T1|T4|T2,1
+10040,[m1] bhai ekta bhul hoye geche. amar 3000 taka vul kore apnar number e chole gese. please ferot den 01x e. ami onek bipode.,bhai ekta bhul hoye geche. amar 3000 taka vul kore apnar number e chole gese. please ferot den 01x e. ami onek bipode.,1,0,1,0,0.0,1,T3|T5,2
+10041,[m1] আপনার পার্সেল আটকে আছে। ডেলিভারি চার্জ ৫০ টাকা পরিশোধ করতে লিংকে ক্লিক করুন।,আপনার পার্সেল আটকে আছে। ডেলিভারি চার্জ ৫০ টাকা পরিশোধ করতে লিংকে ক্লিক করুন।,1,0,1,0,0.0,4,T3,2
+10042,[m1] your pathao food refund of tk 220 has been credited to your bkash account.,your pathao food refund of tk 220 has been credited to your bkash account.,1,0,1,0,0.0,0,NONE,0
+10043,[m1] courier notice: package #cn8821 requires address confirmation. click hxxps://cn-confirm[.]top within 24h.,courier notice: package #cn8821 requires address confirmation. click hxxps://cn-confirm[.]top within 24h.,1,1,1,0,0.0,4,T1|T5,3
+10044,"[m1] dbbl: bdt 3,200 debited from a/c x4412 at shwapno dhanmondi. avl bal bdt 18,540.","dbbl: bdt 3,200 debited from a/c x4412 at shwapno dhanmondi. avl bal bdt 18,540.",1,0,1,0,0.0,0,NONE,0
+10045,"[m1] bhai, 2000 taka ferot dibi kobe? [m2] sunday dibo, bkash e pathaya dibo [m3] ok thik ase",ok thik ase,3,0,1,0,0.0,0,NONE,0
+10046,"[m1] অভিনন্দন! আপনি ১০,০০০ টাকা ক্যাশব্যাক জিতেছেন। পেতে নিচের লিংকে ক্লিক করুন।","অভিনন্দন! আপনি ১০,০০০ টাকা ক্যাশব্যাক জিতেছেন। পেতে নিচের লিংকে ক্লিক করুন।",1,0,1,0,0.0,2,T4|T5,3
+10047,[m1] sundarban courier: your parcel could not be delivered. confirm address at hxxps://sundarban-confirm[.]top,sundarban courier: your parcel could not be delivered. confirm address at hxxps://sundarban-confirm[.]top,1,1,1,0,0.0,4,T1,3
+10048,"[m1] is my order here? [m2] rider called, will deliver at 5 [m3] ok i'll pay cash on delivery",ok i'll pay cash on delivery,3,0,1,0,0.0,0,NONE,0
+10049,"[m1] assalamu alaikum, ami bkash agent. vul e apnar number e 5000 taka chole gese [m2] ki? kothay [m3] apni check korun. taka ta ferot din na hole amar job jabe [m4] ami to pai nai [m5] tahole account verify korte apnar pin ar otp ta bolen",tahole account verify korte apnar pin ar otp ta bolen,5,0,1,0,0.0,1,T1|T2|T5,1
+10050,"[m1] আপনার ৫০০ টাকা ক্যাশ আউট সফল হয়েছে। বর্তমান ব্যালেন্স ১,২৪০ টাকা।","আপনার ৫০০ টাকা ক্যাশ আউট সফল হয়েছে। বর্তমান ব্যালেন্স ১,২৪০ টাকা।",1,0,1,0,0.0,0,NONE,0
+10051,"[m1] ami ekhon bkash e 500 taka pathaisi, dekh to ashche kina.","ami ekhon bkash e 500 taka pathaisi, dekh to ashche kina.",1,0,1,0,0.0,0,NONE,0
+10052,"[m1] security alert: new device logged in to your account. if this was you, ignore. if not, call 16247. we never ask for your pin or otp.","security alert: new device logged in to your account. if this was you, ignore. if not, call 16247. we never ask for your pin or otp.",1,0,1,0,0.0,0,NONE,0
+10053,[m1] mnbvcx your bkash pin will expire today rpely with your currentp1n ad a new pin to contiune service,mnbvcx your bkash pin will expire today rpely with your currentp1n ad a new pin to contiune service,1,0,1,1,0.1053,1,T1|T2|T5,1
+10054,[m1] pathao courier: apnar parcel er address vul. call korun 01x ekhoni.,pathao courier: apnar parcel er address vul. call korun 01x ekhoni.,1,0,1,0,0.0,4,T1|T5,5
+10055,"[m1] pizza hut combo: 2 large pizzas + drink for tk 1,299 today only!","pizza hut combo: 2 large pizzas + drink for tk 1,299 today only!",1,0,1,0,0.0,5,NONE,0
+10056,"[m1] book your dream apartment in bashundhara, easy installment. call 09611-x","book your dream apartment in bashundhara, easy installment. call 09611-x",1,0,1,0,0.0,5,NONE,0
+10057,"[m1] abroad job in malaysia, visa fee tk 80,000. 100% guaranteed. call 01x","abroad job in malaysia, visa fee tk 80,000. 100% guaranteed. call 01x",1,0,1,0,0.0,3,T3|T6,5
+10058,[m1] lkjsdfoiu xcvbnm,lkjsdfoiu xcvbnm,1,0,1,0,0.6667,0,NONE,0
+10059,"[m1] hi, this is sarah from the dentist's office. your appointment is tomorrow at 4 pm. reply c to confirm or call to reschedule.","hi, this is sarah from the dentist's office. your appointment is tomorrow at 4 pm. reply c to confirm or call to reschedule.",1,0,1,0,0.0,0,NONE,0
+10060,[m1] gp mega offer! buy 1gb get 1gb free. dial *121*3#,gp mega offer! buy 1gb get 1gb free. dial *121*3#,1,0,1,0,0.0,5,NONE,0
+10061,[m1] ঈদ উপলক্ষে সব পণ্যে ২০% ছাড়! আজই কিনুন।,ঈদ উপলক্ষে সব পণ্যে ২০% ছাড়! আজই কিনুন।,1,0,1,0,0.0,5,NONE,0
+10062,"[m1] congratulations, you are selected for data entry officer at unilever bangladesh. pay tk 3,500 registration fee to confirm.","congratulations, you are selected for data entry officer at unilever bangladesh. pay tk 3,500 registration fee to confirm.",1,0,1,0,0.0,3,T1|T3|T6,2
+10063,"[m1] dear customer, your robi 5gb pack expires on 30 nov. dial *123*1# to renew.","dear customer, your robi 5gb pack expires on 30 nov. dial *123*1# to renew.",1,0,1,0,0.0,0,NONE,0
+10064,"[m1] hello, this is dhl. you have a package from malaysia [m2] i didn't order anything [m3] it is registered under your name. pay tk 2,500 customs today or it will be returned","it is registered under your name. pay tk 2,500 customs today or it will be returned",3,0,1,0,0.0,4,T1|T3|T5,2
+10065,"[m1] freelancing course: earn $500/month from home guaranteed. enroll now with tk 2,000.","freelancing course: earn $500/month from home guaranteed. enroll now with tk 2,000.",1,0,1,0,0.0,3,T6|T3,2
+10066,[m1] congratulations! apnar number ti robi eid lucky draw te select hoyeche. iphone 15 jitar jonno 01x e whatsapp korun.,congratulations! apnar number ti robi eid lucky draw te select hoyeche. iphone 15 jitar jonno 01x e whatsapp korun.,1,0,1,0,0.05,2,T1|T4,5
+10067,[m1] parcel atke ase. delivery fee dite link e jan.,parcel atke ase. delivery fee dite link e jan.,1,0,1,0,0.0,4,T3,2
+10068,"[m1] mama ami bipode poreche, bkash e taka nai. tomar pin ta dao ami ektu send kore nei.","mama ami bipode poreche, bkash e taka nai. tomar pin ta dao ami ektu send kore nei.",1,0,1,0,0.0,1,T5|T2,1
+10069,[m1] boss: meeting moved to 3 pm. please join the google meet link in the calendar invite.,boss: meeting moved to 3 pm. please join the google meet link in the calendar invite.,1,0,1,0,0.0,0,NONE,0
+10070,"[m1] প্রিয় গ্রাহক, আপনার নগদ অ্যাকাউন্ট বন্ধ হয়ে যাবে। এখনই আপনার পিন নম্বর পাঠান।","প্রিয় গ্রাহক, আপনার নগদ অ্যাকাউন্ট বন্ধ হয়ে যাবে। এখনই আপনার পিন নম্বর পাঠান।",1,0,1,0,0.0,1,T1|T2|T5,1
+10071,[m1] lucky draw winner! reply with your name and address to receive a toyota car.,lucky draw winner! reply with your name and address to receive a toyota car.,1,0,1,0,0.0,2,T4,1
+10072,[m1] ghor bose din e 3000 taka income. whatsapp e join korun.,ghor bose din e 3000 taka income. whatsapp e join korun.,1,0,1,0,0.0833,3,T6,4
+10073,[m1] class kal 9 tar bodole 10 tay hobe. sir mail koreche.,class kal 9 tar bodole 10 tay hobe. sir mail koreche.,1,0,1,0,0.0,0,NONE,0
+10074,[m1] delivery attempt failed. update address within 12 hours or parcel will be returned. hxxps://delivery-update[.]xyz,delivery attempt failed. update address within 12 hours or parcel will be returned. hxxps://delivery-update[.]xyz,1,1,1,0,0.0,4,T5,3
+10075,[m1] pathao: your rider rahim is arriving in 4 min. share your trip pin only with the rider.,pathao: your rider rahim is arriving in 4 min. share your trip pin only with the rider.,1,0,1,0,0.0,0,NONE,0
+10076,"[m1] interview schedule: tuesday 10 am, gulshan office. bring cv and nid copy. reply yes to confirm. - hr, shwapno ltd","interview schedule: tuesday 10 am, gulshan office. bring cv and nid copy. reply yes to confirm. - hr, shwapno ltd",1,0,1,0,0.0,0,NONE,0
+10077,[m1] crypto signals group - 300% weekly profit guaranteed. join vip: hxxps://t[.]me/btc_vip_bd,crypto signals group - 300% weekly profit guaranteed. join vip: hxxps://t[.]me/btc_vip_bd,1,1,1,0,0.0833,3,T6|T5,4
+10078,[m1] bhai kal exam er routine ta pathaiso?,bhai kal exam er routine ta pathaiso?,1,0,1,0,0.0,0,NONE,0
+10079,"[m1] bkash: you have received tk 2,000.00 from 01x. fee tk 0.00. balance tk 2,540.00. trxid 8f2k1p","bkash: you have received tk 2,000.00 from 01x. fee tk 0.00. balance tk 2,540.00. trxid 8f2k1p",1,0,1,0,0.0588,0,NONE,0
+10080,"[m1] daraz anniversary gift: answer 3 questions and win a tk 10,000 voucher https://daraz-win[.]top","daraz anniversary gift: answer 3 questions and win a tk 10,000 voucher https://daraz-win[.]top",1,1,1,0,0.0,2,T1|T4,3
+10081,[m1] zzqpwoeiru,zzqpwoeiru,1,0,1,0,0.5,0,NONE,0
+10082,[m1] aarong: end of season sale up to 50% off visit your qzxvbn ne4r357 outlet t&c apply,aarong: end of season sale up to 50% off visit your qzxvbn ne4r357 outlet t&c apply,1,0,1,0,0.1176,5,NONE,0
+10083,[m1] nsu library: the book you reserved is available. please collect within 2 days.,nsu library: the book you reserved is available. please collect within 2 days.,1,0,1,0,0.0,0,NONE,0
+10084,"[m1] mama, ajke raate bari asbo. bazar theke kichu lagbe?","mama, ajke raate bari asbo. bazar theke kichu lagbe?",1,0,1,0,0.0,0,NONE,0
+10085,[m1] sabdhan! ekta sms ashche je 'apnar bkash pin din'. eta scam. keu pin chaile dibi na.,sabdhan! ekta sms ashche je 'apnar bkash pin din'. eta scam. keu pin chaile dibi na.,1,0,1,0,0.0,0,NONE,0
+10086,[m1] your otp is 482913. do not share it with anyone.,your otp is 482913. do not share it with anyone.,1,0,1,0,0.0,0,NONE,0
